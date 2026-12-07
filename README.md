@@ -1,4 +1,4 @@
-# 🤖 CAR — Fast Personal AI Voice Assistant
+# 🤖 jarvis — Fast Personal AI Voice Assistant
 
 A fast, witty, and 100% free AI assistant inspired by Iron Man's JARVIS. Designed to run smoothly on Windows without heavy background loads, subscription fees, or expensive local hardware requirements.
 
@@ -24,7 +24,7 @@ A fast, witty, and 100% free AI assistant inspired by Iron Man's JARVIS. Designe
 - **`api_key.txt`**: Easy, quote-free key storage.
 
 ### 4. Solved API & Startup Issues
-- **100% Free AI**: Switched away from Groq's prepaid model to Google Gemini API (no credit card required, free daily quota).
+- **100% Free AI**: Switched away from Groq's prepaid model to Google Gemini API (no credit card required, free daily quota).you can also add the local llm in that you want .
 - **Fixed Syntax & Encoding Errors**: Resolved empty assignment syntax crashes and Windows CP1252 character map issues.
 - **API Key Verification**: Tested and validated your Gemini API key (`AQ.Ab8RN6...`) against live endpoints.
 - **Upgraded Model**: Configured `gemini-3.5-flash-lite`, the newest and fastest low-latency model.
